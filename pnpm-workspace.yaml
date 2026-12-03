@@ -38,5 +38,3 @@ overrides:
   # GHSA-ghv9-86vm-4v8m (critical, command injection on Windows): prisma → @prisma/dev →
   # foreground-child still resolves cross-spawn 7.0.x; 7.1.x is a compatible fix.
   cross-spawn@>=7.0.0 <7.1.0: ^7.1.2
-  # GHSA-37g9-w4hg-h9qr (high, DoS via unbounded pongs), through @nestjs/graphql.
-  ws@>=8.0.0 <8.23.0: ^8.23.1

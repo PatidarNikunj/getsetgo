@@ -184,7 +184,7 @@ services:
         condition: service_healthy
 
   redisinsight:
-    image: redis/redisinsight:3.10
+    image: redis/redisinsight:3.12
     profiles: [tools]
     restart: unless-stopped
     environment:
